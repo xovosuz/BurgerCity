@@ -1,0 +1,6 @@
+{
+  "name": "Burger City",
+  "description": "Burger City — shinam muhit, mazali burgerlar va lavashlar, onlayn buyurtma berish, stol band qilish hamda 5 tilli menyu ilovasi.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
